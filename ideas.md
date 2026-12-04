@@ -5,6 +5,18 @@ Researched 21 November 2026. Re-check every rule before writing a script; Umrah 
 
 ## Review notes
 
+### 4 December 2026 (weekly check, news from 24 Nov to 4 Dec)
+- **No Umrah visa, Nusuk Umrah or Ministry of Religious Affairs rule changes found** in the last 10 days. No pending script needed a fact change, so no pending script was edited.
+- **Nusuk Hajj 2027 registration opened (Hajj, not Umrah):** the Saudi ministry opened Direct Hajj Program registration on hajj.nusuk.sa from 2 Dec 2026. Pakistan is not in the list of Direct Hajj countries. Pakistani viewers may confuse this with Umrah or think they can apply. ([ummid.com, 3 Dec](https://ummid.com/news/2026/12/3/direct-hajj-program-2027-registration-begins-via-nusuk.html)) See idea #1 below.
+- **Flights (still not an Umrah suspension):** Air India extended its Jeddah, Riyadh and Dammam suspension to 31 Dec 2026 (announced 29 Nov). Etihad, Emirates and IndiGo still have Riyadh/Dammam cuts; Jeddah is running for several carriers. ([Migflug, 30 Nov](https://migflug.com/afterburner/air-india-saudi-arabia-flight-suspension-extended-december-31-2026/)) I found no update after 9 Oct on PIA's Riyadh suspension ([Arab News, 9 Oct](https://www.arabnews.pk/pakistan/pakistans-pia-suspends-riyadh-flights-after-houthi-attacks-on-saudi-airports-3003663)). Check PIA, Airblue, AirSial and Fly Jinnah notices yourself.
+- **Airport offloading:** FIA offloaded a woman travelling for Umrah at Multan airport on 25 Nov over allegedly forged Saudi documents arranged with an agent's help ([The Nation, 25 Nov](https://www.nation.com.pk/25-Nov-2026/woman-offloaded-multan-airport-alleged-forged-saudi-travel-documents)). Not a rule change; see idea #2.
+- **Karachi vaccination (idea #4 of 27 Nov) still unclear:** Border Health Services resumed vaccination near Karachi airport on 11 Oct, meningitis fee Rs 2,785 ([Pakistan Report, 11 Oct](https://pakistanreport.pk/pakistan/karachi-airport-umrah-traveller-vaccination-services/)), but Tribune reported it stopped on 7 Nov ([Tribune, 8 Nov](https://tribune.com.pk/story/2639185/umrah-vaccination-for-saudi-arabia-passengers-halted)). I found nothing newer.
+- **Action needed, publish dates in the past:** `scripts/done/` is empty, so these pending scripts were never uploaded, and their `publish_at` has passed: 26 Nov, 28 Nov (short), 30 Nov, 1 Dec (short), 3 Dec. The pipeline will refuse them. Give each a new future date before approving. `2026-12-05-short` publishes tomorrow at 13:00.
+- **New this week (approved: false):**
+  - `2026-12-10-rawdah-permit-nusuk-app.md` (Thu 10 Dec 19:00): Rawdah permit through Nusuk, step by step. **Please check:** the official ministry permit page returned "page not found" today, so the once-per-365-days rule, waitlist, instant booking and 10-minute slot come from Gulf News/Siasat (Jan 2025) and Wego (Sep 2026). Open the Nusuk app and confirm before approving. The MY TAKE section is empty for you to fill.
+  - `2026-12-12-short-nusuk-free-umrah-contest.md` (Sat 12 Dec 13:00): Nusuk free Umrah contest, no fee, scam warning. End date 20 Dec is reported, not official; if the contest ends earlier, drop this Short.
+  - Mon 7 Dec slot skipped: a script already exists.
+
 ### 27 November 2026 (weekly check, news from 17 to 27 Nov)
 - **No Umrah visa, Nusuk or Ministry of Religious Affairs rule changes found** in the last 10 days. No Saudi authority has announced a suspension of Umrah. The pending scripts' rules are still correct.
 - **Official season dates confirmed** on the Saudi Ministry of Hajj and Umrah site (published 17 May 2026): last visa issuance 9 Mar 2027 (1 Shawwal 1448), last entry 23 Mar 2027, last departure 7 Apr 2027. I added this official source to the Sources of `2026-11-26`, `2026-12-05-short` and `2026-12-07` (no narration changed). ([haj.gov.sa](https://haj.gov.sa/en/Media-Center/Ministry-News/2026/Ministry-of-Hajj-and-Umrah-Announces-the-Umrah-Season-Calendar-for-1448-AH))
@@ -15,6 +27,19 @@ Researched 21 November 2026. Re-check every rule before writing a script; Umrah 
 - **No new scripts this week:** the Mon 30 Nov, Thu 3 Dec and Sat 5 Dec slots already have scripts, so they were skipped as the routine says. Next free slots: Thu 10 Dec and Sat 12 Dec.
 - **Length fixed (27 Nov, on owner's go-ahead):** the four long scripts were 450 to 679 words. I added new sections using only facts already sourced: 26 Nov +checklist (now 825 words), 30 Nov +90-day example, 3 misconceptions, 4 questions for the agent (763), 3 Dec +family example, what to do if there is a problem (717), 7 Dec +mid-Ramadan example, after-Eid section, 6-step booking order (730). Chapter times in descriptions are estimates; check them after building the video. `approved` is still false in all of them.
 - Idea #5 (food voucher) from 21 Nov: sources disagree whether it is SAR 20 "per day" ([The Asian Mirror, 4 Aug](https://theasianmirror.com/latest/81472/saudi-arabia-makes-nusuk-food-voucher-mandatory-for-pakistan-umrah-pilgrims/)) or "per night" ([Pakistan Observer, 20 Jul](https://pakobserver.net/saudi-arabia-introduces-new-umrah-visa-requirements-for-pakistani-pilgrims-from-rabiul-awal/)), and no official document was found. Confirm with your operator / Nusuk before scripting it.
+
+## 2026-12-04
+
+| # | Working title | Why people click now | Angle | Effort | Status |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Nusuk Hajj 2027 registration khul gayi: kya Pakistani apply kar sakte hain? | Saudi ministry opened Direct Hajj 2027 registration on hajj.nusuk.sa on 2 Dec 2026; Pakistan is not on the Direct Hajj country list ([ummid.com, 3 Dec](https://ummid.com/news/2026/12/3/direct-hajj-program-2027-registration-begins-via-nusuk.html)) | Clear the confusion: Nusuk Hajj vs Nusuk Umrah, and where Pakistanis apply for Hajj instead (confirm the current Pakistan Hajj scheme on mora.gov.pk first) | Easy | |
+| 2 | Airport par offload: Umrah musafir in kaghzaat mein ghalti na karein | FIA offloaded an Umrah traveller at Multan on 25 Nov over allegedly forged Saudi documents arranged by an agent ([The Nation, 25 Nov](https://www.nation.com.pk/25-Nov-2026/woman-offloaded-multan-airport-alleged-forged-saudi-travel-documents)); a pilgrim was refused boarding at Islamabad over incomplete documents ([Dawn, 25 Jun](https://www.dawn.com/news/2010705)) | Calm "papers ready" checklist. Do not name the people. Needs an official FIA/MoRA document list before scripting | Medium | Needs official list |
+| 3 | Wizarat ka naya "Nabtaker" platform: Hajj/Umrah ki behtari ke liye apni tajweez kaise dein | Ministry launched the Nabtaker ideas platform on 1 Dec 2026 ([Arab News, 1 Dec](https://www.arabnews.com/saudi-arabia/saudi-govt-invites-public-input-to-improve-hajj-umrah-services-3014756)) | Low priority: login is via Nafath, so it mainly suits Saudi residents (Pakistanis working in KSA) | Easy | |
+| 4 | Umrah ke liye kam rush wale mahine: Saudi official data kya kehta hai | GASTAT: 4,094,293 Umrah performers in Apr to Jun 2026, 861,748 from abroad ([The Nation, 1 Dec](https://www.nation.com.pk/01-Dec-2026/4-million-perform-umrah-saudi-arabia-second-quarter-2026)) | Compare quarters from GASTAT releases; no price claims without a source | Medium | Needs more quarters |
+
+Updates to older ideas: 27 Nov #1 (Nusuk free Umrah contest) is now a Short for 12 Dec; 27 Nov #3 (Rawdah permit) is now a long script for 10 Dec; 27 Nov #2 (flights) is still live, as Air India has extended its suspension to 31 Dec.
+
+**Recommendation:** #1 next (timely, and stops wrong applications), then #2 once an official document list is found.
 
 ## 2026-11-27
 
