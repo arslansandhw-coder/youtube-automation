@@ -22,6 +22,7 @@ description: |
   ARY News, 15 Jul 2026: https://arynews.tv/umrah-services-new-rules-for-pilgrims-in-pakistan
   Arab News, 18 Jul 2026: https://www.arabnews.pk/node/2651416/saudi-arabia
   Daily Times, 4 Aug 2026: https://dailytimes.com.pk/?p=1533318
+  Saudi Press Agency, 10 Dec 2026: https://www.spa.gov.sa/en/N2748406
   Photos: Pexels (pexels.com)
 tags: [umrah visa 2026, umrah new rules, nusuk, umrah from pakistan, umrah visa pakistan, umrah 1448, umrah booking, umrah guide urdu, saudi visa, umrah asaan]
 thumbnail_text: "UMRAH VISA NEW RULES"
@@ -60,6 +61,8 @@ approved: false
 ان بکنگز کے ساتھ ایک بکنگ ریفرنس نمبر بنتا ہے۔ اسی نمبر کے بغیر ویزا آگے نہیں بڑھتا۔
 
 پاکستانی پاسپورٹ والوں کے لیے عملی طریقہ یہ ہے کہ یہ سب کچھ کسی لائسنس یافتہ عمرہ آپریٹر کے ذریعے ہو۔
+
+ایک نئی بات بھی نوٹ کر لیں۔ دس دسمبر دو ہزار چھبیس سے نسک ایپ میں براہ راست عمرہ پیکیج بک کرنے کا آپشن بھی آ گیا ہے، لیکن ویزا صرف اہل کیٹیگریز کو ملتا ہے۔ پاکستانیوں کے لیے یہ دستیاب ہے یا نہیں، ابھی سرکاری طور پر واضح نہیں، اس لیے ایپ میں اپنی اہلیت خود چیک کریں۔
 
 # Qanoon 3 | قانون 3: ہر زائر کے لیے نسک پرمٹ
 [B-roll: phone par Nusuk app ka permit screen]
@@ -137,4 +140,5 @@ approved: false
 - Wego, "Umrah Visa from Pakistan 2026", updated 4 Sep 2026: https://blog.wego.com/how-to-apply-umrah-visa-pakistan-2026/ (Pakistanis go through licensed operators)
 - ARY News, 15 Jul 2026: https://arynews.tv/umrah-services-new-rules-for-pilgrims-in-pakistan (only ministry-approved companies)
 - Arab News, 18 Jul 2026: https://www.arabnews.pk/node/2651416/saudi-arabia (Pakistan about 200,000 pilgrims, top source country)
-- Daily Times, 4 Aug 2026: https://dailytimes.com.pk/?p=1533318 (food vouchers for Pakistan, India, Bangladesh, Egypt)]
+- Daily Times, 4 Aug 2026: https://dailytimes.com.pk/?p=1533318 (food vouchers for Pakistan, India, Bangladesh, Egypt)
+- Saudi Press Agency, 10 Dec 2026: https://www.spa.gov.sa/en/N2748406 and ARY News, 11 Dec 2026: https://arynews.tv/saudi-arabia-launches-direct-umrah-package-bookings-inside-the-nusuk-app (direct Umrah package booking in the Nusuk app from 10 Dec 2026; visa for eligible categories only; no country list published; added 11 Dec 2026)]
